@@ -1,0 +1,14 @@
+#Band Name Generator Project
+
+First_Name = input("What is your name?:\n")
+print("Hello " + First_Name + " hope you are doing well!\n")
+
+
+Name_of_City = input("Which city did you grow up in?:\n")
+
+Name_of_Pet = input("\nWhat is the name a pet you know about or own?:\n")
+
+
+Band_Name = len(Name_of_City + Name_of_Pet)
+print("\nYour band name could be " + Name_of_City + " " + Name_of_Pet + "\n")
+print(Band_Name)
